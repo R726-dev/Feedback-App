@@ -4,8 +4,7 @@ import {BrowserRouter} from 'react-router-dom'
 import './index.css'
 import FeedApp from './feedback-app.jsx'
 ReactDOM.createRoot(document.getElementById("root")).render(
-  <BrowserRouter basename='/my-react-app/' future={{v7_startTransition:true,
-    v7_relativeSplatPath:true}}>
+  <BrowserRouter basename={import.meta.env.BASE_URL}>
     <FeedApp />
   </BrowserRouter>
-);
+);render

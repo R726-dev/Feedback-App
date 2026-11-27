@@ -5,4 +5,13 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   plugins: [react()],
   base:'/Feedback-App/',
+  server:{
+    proxy:{
+      '/feedback':{
+        target:'http://localhost:5000',
+        changeOrigin:true,
+        
+      }
+    }
+  }
 })
