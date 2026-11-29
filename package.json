@@ -13,7 +13,7 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
     "server": "json-server --watch --host 0.0.0 db.json --port $PORT",
-    "start": "json-server --watch db.json --host 0.0.0.0 -port $PORT"
+    "start": "json-server --watch db.json --host 0.0.0.0 --port $PORT"
   },
   "dependencies": {
     "concurrently": "^10.0.6",
