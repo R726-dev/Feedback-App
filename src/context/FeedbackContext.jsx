@@ -11,7 +11,7 @@ export const FeedbackProvider = ({ children }) => {
         edit: false
     })
 
-    const API_URL = 'https://feedback-app-hrzo.onrender.com/feedback'
+    const API_URL = 'http://localhost:5000/api/feedback'
 
     useEffect(() => {
         fetchFeedback()
@@ -38,7 +38,7 @@ export const FeedbackProvider = ({ children }) => {
     // Add feedback
     const addFeedback = async (newFeedback) => {
         try {
-            const response = await fetch(`${API_URL}?_sort=id&_order=desc`, {
+            const response = await fetch(API_URL, {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -70,7 +70,7 @@ export const FeedbackProvider = ({ children }) => {
                 }
 
                 setFeedback((prevFeedback) =>
-                    prevFeedback.filter((item) => item.id !== id)
+                    prevFeedback.filter((item) => item._id !== id)
                 )
             } catch (error) {
                 console.error('Error deleting feedback:', error)
@@ -105,7 +105,7 @@ export const FeedbackProvider = ({ children }) => {
 
             setFeedback((prevFeedback) =>
                 prevFeedback.map((item) =>
-                    item.id === id ? data : item
+                    item._id === id ? data : item
                 )
             )
         } catch (error) {

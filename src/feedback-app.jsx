@@ -28,10 +28,16 @@ function FeedbackApp(){
         <Feedbackstat />
         <Feedbacklist />
         
-        <Card>
-                <NavLink to='/' activeclassame='active'>Home</NavLink>
-                <NavLink to='/' activeclassname='active'>About</NavLink>
-                </Card>
+    
+                <div className='nav-links'>
+                    <NavLink to='/'>
+                    Home
+                    </NavLink>
+                    <NavLink to='/about'>
+                    About
+                    </NavLink>   
+                </div>
+            
                 </>
 }>
         </Route>

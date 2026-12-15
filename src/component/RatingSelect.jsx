@@ -46,7 +46,7 @@ export default function RatingSelect({select}) {
                 
             </li>
             <li>
-                <input type='radio' id='num6' name='rating' value='6' onChange={handleChange} checked={6}/>
+                <input type='radio' id='num6' name='rating' value='6' onChange={handleChange} checked={selected===6}/>
                 <label htmlFor='num6'>6</label>
 
                 
