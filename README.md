@@ -22,12 +22,12 @@ Users can add feedback, provide ratings, view submitted feedback and update or d
 - JavaScript
 - CSS
 - React Router
-- Fetch API
+- Axios API
 
 **Backend:**
 - Node.js
 - Express.js
-- PostgreSQL
+- MongoDB
 
 ## Purpose
 
