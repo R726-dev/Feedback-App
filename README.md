@@ -1,16 +1,38 @@
-# React + Vite
+# Feedback App 💬
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Feedback App is a full-stack web application that allows users to submit and manage feedback through a simple and interactive interface.
 
-Currently, two official plugins are available:
+Users can add feedback, provide ratings, view submitted feedback and update or delete existing entries.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Add Feedback:** Submit feedback with a rating.
+- **View Feedback:** Display submitted feedback.
+- **Edit Feedback:** Update existing feedback.
+- **Delete Feedback:** Remove feedback entries.
+- **Rating System:** Provide ratings from 1 to 10.
+- **API Integration:** Connect the React frontend with the backend REST API.
+- **Responsive Interface:** Designed for a user-friendly experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+**Frontend:**
+- React.js
+- Vite
+- JavaScript
+- CSS
+- React Router
+- Fetch API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Backend:**
+- Node.js
+- Express.js
+- PostgreSQL
+
+## Purpose
+
+This project was developed to gain practical experience in full-stack development, CRUD operations, REST API integration and database management.
+
+## Developer
+
+Developed as a practical full-stack development project.
